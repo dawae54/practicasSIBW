@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1473.015"
+   height="1405.3608"
+   viewBox="0 0 1473.015 1405.3608"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="twitter.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.32518337"
+     inkscape:cx="107.63158"
+     inkscape:cy="682.69173"
+     inkscape:window-width="1920"
+     inkscape:window-height="1006"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1" />
+  <rect
+     style="fill:#000000;stroke-width:3"
+     id="rect1"
+     width="1473.015"
+     height="1405.3608"
+     x="0"
+     y="0" />
+  <path
+     d="M 818.71939,596.1637 1265.4464,76.8797 h -105.86 l -387.89301,450.887 -309.809,-450.887 h -357.328 l 468.492,681.821 -468.492,544.549 h 105.866 l 409.625,-476.152 327.181,476.152 H 1304.5564 L 818.69339,596.1637 Z m -144.998,168.544 -47.468,-67.894 -377.686,-540.2396 h 162.604 l 304.797,435.9906 47.468,67.894 396.20001,566.721 H 997.03239 l -323.311,-462.446 z"
+     fill="#ffffff"
+     id="path1" />
+</svg>
